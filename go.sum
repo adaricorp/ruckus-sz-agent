@@ -498,12 +498,12 @@ go.opentelemetry.io/collector/component/componenttest v0.165.0 h1:QiEJxLAVPeCiOW
 go.opentelemetry.io/collector/component/componenttest v0.165.0/go.mod h1:X1PiMTGzSTXyexd0a7/Yf6vIEgLo1IaiiWZkjqNfMgs=
 go.opentelemetry.io/collector/confmap v1.72.0 h1:71rprTIzMklezSGMKl9VY3tuwEXVBCTbDcfiYcPG3jA=
 go.opentelemetry.io/collector/confmap v1.72.0/go.mod h1:YlxLXlOlezglhVUoAkXMZuXMvtVCmE/f8XFFf2KK+WA=
-go.opentelemetry.io/collector/consumer v1.71.0 h1:egnXLH6m256ttDvvL0NTviwlMEQhrHNR0I8s1GY6XOU=
-go.opentelemetry.io/collector/consumer v1.71.0/go.mod h1:odOdcBSswj/1fidBYmnftcqn8WuF6Sfz943u8Ty7F2U=
+go.opentelemetry.io/collector/consumer v1.72.0 h1:ZveAZqLNQmX31dupyvHDbU2l39yL+Wrx57mNsv4pLuM=
+go.opentelemetry.io/collector/consumer v1.72.0/go.mod h1:s3rqgdlCzp1C/R6kdIhYkbHQFrhLJzlnnewfaPQVEN8=
 go.opentelemetry.io/collector/consumer/consumertest v0.165.0 h1:cTARsTiioRMMdeaHuJxGbzoJQULOSLe+qEWO+jMeYnQ=
 go.opentelemetry.io/collector/consumer/consumertest v0.165.0/go.mod h1:TJxLd/kIWQKfCgkETfNNqCr8GA7o69mNrL1f9DG7e8s=
-go.opentelemetry.io/collector/consumer/xconsumer v0.165.0 h1:ym0CBlY20cZUPYMCmG/APQdTdwwrGjpIR5ymFDBbXEI=
-go.opentelemetry.io/collector/consumer/xconsumer v0.165.0/go.mod h1:h13KGB4Q16N7euhqwmN+ORWH8+WJpHAyUPZNJxAAKxU=
+go.opentelemetry.io/collector/consumer/xconsumer v0.166.0 h1:0YPpL99WAp1vwkcSHF4VAlIEf0PZ0mmBNwQqsLxYuZo=
+go.opentelemetry.io/collector/consumer/xconsumer v0.166.0/go.mod h1:H1X5FmOXnIoB2pasUAOoKgjret0ZzdtO1qVWaZx2ld4=
 go.opentelemetry.io/collector/featuregate v1.72.0 h1:4DzXzx56ygZWwRsThlFFB7DaGoHBAWtPQE+4cHd/uLs=
 go.opentelemetry.io/collector/featuregate v1.72.0/go.mod h1:dRYifiJa2vQ6LWpPwHny4mL82mnGWsWEVeVWw+DhYJw=
 go.opentelemetry.io/collector/internal/componentalias v0.165.0 h1:Mzq1DpllMj+zUwJKC4M66wQQXObRojkigYT1fgoY2cs=
