@@ -240,8 +240,8 @@ github.com/grafana/jsonparser v0.0.0-20250909130937-5f438463be34 h1:sQ4hElLT1o+Y
 github.com/grafana/jsonparser v0.0.0-20250909130937-5f438463be34/go.mod h1:796sq+UcONnSlzA3RtlBZ+b/hrerkZXiEmO8oMjyRwY=
 github.com/grafana/loki/pkg/push v0.0.0-20260811170223-1c85f9be7ea2 h1:4zk0nrjbGhUCc3d9MWuGMNB8B46qQ61lfWu3tp7PB90=
 github.com/grafana/loki/pkg/push v0.0.0-20260811170223-1c85f9be7ea2/go.mod h1:Rw9B4KOtfcZEmR5/4Jxqam6nYLfDTez9KyU9xCbV7C8=
-github.com/grafana/loki/v3 v3.7.10 h1:4PD0v+FhYOXge4JXmQk7dK4YBq6ItZSx2xlfG8QU3nk=
-github.com/grafana/loki/v3 v3.7.10/go.mod h1:WMHisaoO9FiUm3hrqv0H0Mn7BbFW0ESYUY00hsrEYfM=
+github.com/grafana/loki/v3 v3.7.11 h1:kNrQ4lspfaN8ssdZB/5yq7EP2TUARse8zblbCQEHWvA=
+github.com/grafana/loki/v3 v3.7.11/go.mod h1:aratWNaabHbSFmjmwkRFocHM3/eQXMqxQ1aSz6xJYsc=
 github.com/grafana/memberlist v0.3.1-0.20260921102813-8c522db348af h1:lrJdCKFFudfYdIQaOoYunORS8LGplY4QgK1iF9uj9b4=
 github.com/grafana/memberlist v0.3.1-0.20260921102813-8c522db348af/go.mod h1:hBsKPfoN6LPaWuxns4g43DDXMoktHb1q9R7aR+C7mPg=
 github.com/grafana/otel-profiling-go v0.7.0 h1:Q6CBLSgAnYmNQNNrj4ipG0S/K/K8iazA9E4kYRzZf0I=
