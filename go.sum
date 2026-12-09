@@ -532,8 +532,8 @@ go.opentelemetry.io/contrib/bridges/prometheus v0.73.0 h1:6Lf0eW/d3X3Fw0t3GxAtAe
 go.opentelemetry.io/contrib/bridges/prometheus v0.73.0/go.mod h1:Jgn/ApMyi9v+meWAMyoB4dYNKjvkrJPBv6bwwIB9Y8w=
 go.opentelemetry.io/contrib/exporters/autoexport v0.73.0 h1:FaizGounAvvPLeYSZwSZTIEeVHNJz+LbsQQQO7RXJr8=
 go.opentelemetry.io/contrib/exporters/autoexport v0.73.0/go.mod h1:y44R26hiBT5syOw3lhNK5gwyZnQtehUx3pWWruHwtAM=
-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0 h1:Tq+E65HaNbZTeqcLw6QUhsV+/EIWdkfUH2CQzcrlE5M=
-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0/go.mod h1:A+EVhDakAj1waJBPhmTszZaSr08ww8MRRKy1nB1rqck=
+go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0 h1:yOOHL7WQmT5n4xrQBB6s+yafbin3MzgcbKf3/CH1ZFY=
+go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0/go.mod h1:DTJkgVxlaKt9FKC75aDAXA5RjDtiBT7+TqKRdCS+aTE=
 go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace v0.73.0 h1:+5pmqVWbYEQLTB9Zmam3z6Gcdsf0ZoDZ0m7DpQVIPf8=
 go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace v0.73.0/go.mod h1:rWO2x939u9NGXnXiC4+z1E9KSIQLSp3ddPXHzwj38kk=
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0 h1:WE8m2HQ/GJ4YrD6Czhz2SD8mk+pw3MDW6auqxuWZKb0=
