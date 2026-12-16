@@ -526,8 +526,8 @@ go.opentelemetry.io/collector/processor v1.73.0 h1:sCZjN2Zcqc3ln4zGZSbiSmSx7M3Mo
 go.opentelemetry.io/collector/processor v1.73.0/go.mod h1:EgQ/REVZ4YNxBgLhVCiC1GDMDqTzO3Nc0pIeZlnY3CM=
 go.opentelemetry.io/collector/processor/processortest v0.166.0 h1:OvcLWBseqVsHj8lN8iSS6RiV4VtYvbxyGx3t/bbRLv0=
 go.opentelemetry.io/collector/processor/processortest v0.166.0/go.mod h1:hEWAod4MreZOYBPFPMoIM1mcO6ZLwoj20559ARUUAaQ=
-go.opentelemetry.io/collector/processor/xprocessor v0.166.0 h1:W0DYhf70PIV5SWE3fC6c1TBJNg62EDmE0QDwqoyUnms=
-go.opentelemetry.io/collector/processor/xprocessor v0.166.0/go.mod h1:BOapzWc1ir6oV8lK9vya7vfWdb8m/mSCAShwaafLL8Y=
+go.opentelemetry.io/collector/processor/xprocessor v0.167.0 h1:T07G6uFQMImHm+/7GlNCHKNmMUTCya9JXuEfudgLHWE=
+go.opentelemetry.io/collector/processor/xprocessor v0.167.0/go.mod h1:IsA1+Tsc8sqy+z2/61e1A6liQB0z6r9YAbOsCg1QKKA=
 go.opentelemetry.io/contrib/bridges/prometheus v0.73.0 h1:6Lf0eW/d3X3Fw0t3GxAtAe/JN04d0a3qZ1ZBIo2fvTo=
 go.opentelemetry.io/contrib/bridges/prometheus v0.73.0/go.mod h1:Jgn/ApMyi9v+meWAMyoB4dYNKjvkrJPBv6bwwIB9Y8w=
 go.opentelemetry.io/contrib/exporters/autoexport v0.73.0 h1:FaizGounAvvPLeYSZwSZTIEeVHNJz+LbsQQQO7RXJr8=
