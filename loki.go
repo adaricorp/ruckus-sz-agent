@@ -5,14 +5,14 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/grafana/loki/v3/pkg/logproto"
+	"github.com/grafana/loki/pkg/push"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"
 )
 
 type lokiWriteClient struct {
-	client  logproto.PusherClient
+	client  push.PusherClient
 	timeout time.Duration
 }
 
@@ -29,7 +29,7 @@ func newLokiWriteClient(server string, timeout time.Duration) (lokiWriteClient, 
 	}
 
 	return lokiWriteClient{
-		client:  logproto.NewPusherClient(grpcClient),
+		client:  push.NewPusherClient(grpcClient),
 		timeout: timeout,
 	}, nil
 }
@@ -42,8 +42,8 @@ func (l lokiWriteClient) write(entry logEntry) error {
 		ctx = metadata.AppendToOutgoingContext(ctx, "X-Scope-OrgID", *lokiTenantID)
 	}
 
-	_, err := loki.client.Push(ctx, &logproto.PushRequest{
-		Streams: []logproto.Stream{entry.marshal()},
+	_, err := loki.client.Push(ctx, &push.PushRequest{
+		Streams: []push.Stream{entry.marshal()},
 	})
 	if err != nil {
 		return err
