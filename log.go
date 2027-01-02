@@ -6,7 +6,6 @@ import (
 	"time"
 
 	"github.com/grafana/loki/pkg/push"
-	"github.com/grafana/loki/v3/pkg/logproto"
 )
 
 func checkTimestamp(t time.Time) error {
@@ -79,10 +78,10 @@ func (e logEntry) String() string {
 	)
 }
 
-func (e logEntry) marshal() logproto.Stream {
-	return logproto.Stream{
+func (e logEntry) marshal() push.Stream {
+	return push.Stream{
 		Labels: e.labels,
-		Entries: []logproto.Entry{
+		Entries: []push.Entry{
 			{
 				Timestamp:          e.timestamp,
 				Line:               e.message,
